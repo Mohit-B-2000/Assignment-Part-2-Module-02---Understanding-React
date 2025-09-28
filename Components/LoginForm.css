@@ -1,0 +1,21 @@
+#formContainer {
+  padding: 25px;
+  background-color: brown;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+#userName {
+  width: 50%;
+}
+
+#password {
+  width: 50%;
+}
+
+#submit {
+  width: 50%;
+}
